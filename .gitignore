@@ -16,8 +16,7 @@ env/
 # --- Log va keshlar ---
 *.log
 logs/
-nohup.out
-.pytest_cache/
+nohup.out 
 .mypy_cache/
 .cache/
 
