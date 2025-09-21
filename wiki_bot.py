@@ -18,7 +18,7 @@ dp = Dispatcher()
 @dp.message(CommandStart())
 async def start_handler(message: Message):
     await message.answer(
-        "Salom! Men Wikipedia botman\n"
+        "Salom! Men Wikipedia botman \n"
     )
 
 @dp.message(F.text)

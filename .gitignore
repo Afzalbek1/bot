@@ -1,0 +1,34 @@
+# --- Python umumiy ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environment ---
+.venv/
+venv/
+env/
+
+# --- Dotenv (sirlar) ---
+.env
+.env.*
+!.env.example   # namuna faylni track qilish mumkin
+
+# --- Log va keshlar ---
+*.log
+logs/
+nohup.out
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# --- Build/artifacts ---
+build/
+dist/
+*.egg-info/
+
+# --- Editor/OS fayllari ---
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
